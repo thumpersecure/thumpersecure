@@ -1,10 +1,10 @@
 {
-  "last_updated_utc": "2026-11-30T17:36:04.516Z",
+  "last_updated_utc": "2026-12-02T00:34:34.304Z",
   "stats": {
-    "tools_count": 20,
+    "tools_count": 22,
     "stars_total": 779,
     "featured_count": 4,
-    "followers": 96
+    "followers": 98
   },
   "repos": [
     {
@@ -34,9 +34,9 @@
         "telephone-number"
       ],
       "stars": 146,
-      "last_updated": "2026-11-24T00:47:43Z",
+      "last_updated": "2026-12-01T20:33:18Z",
       "language": "Python",
-      "homepage": null,
+      "homepage": "https://thumpersecure.github.io/Telespot/",
       "html_url": "https://github.com/thumpersecure/Telespot",
       "featured": true
     },
@@ -172,7 +172,7 @@
         "wireless"
       ],
       "stars": 15,
-      "last_updated": "2026-10-18T04:41:22Z",
+      "last_updated": "2026-12-01T21:20:10Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/blueTTool/",
       "html_url": "https://github.com/thumpersecure/blueTTool",
@@ -235,6 +235,28 @@
       "language": "HTML",
       "homepage": "https://thumpersecure.github.io/fraud-osint/",
       "html_url": "https://github.com/thumpersecure/fraud-osint",
+      "featured": false
+    },
+    {
+      "name": "g2ntfy",
+      "description": "ntfy notifications on Even Realities G2 glasses: Even Hub plugin + iPhone PWA",
+      "topics": [],
+      "stars": 0,
+      "last_updated": "2026-12-01T03:46:58Z",
+      "language": "TypeScript",
+      "homepage": "https://thumpersecure.github.io/g2ntfy/",
+      "html_url": "https://github.com/thumpersecure/g2ntfy",
+      "featured": false
+    },
+    {
+      "name": "gaslighting-wiki",
+      "description": "Research-based wiki on gaslighting: tactics, contexts, PTSD/complex PTSD, the studies, recovery",
+      "topics": [],
+      "stars": 0,
+      "last_updated": "2026-12-01T22:53:48Z",
+      "language": "HTML",
+      "homepage": null,
+      "html_url": "https://github.com/thumpersecure/gaslighting-wiki",
       "featured": false
     },
     {
