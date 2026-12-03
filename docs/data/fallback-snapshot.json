@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-02T00:34:34.304Z",
+  "last_updated_utc": "2026-12-03T05:46:09.351Z",
   "stats": {
-    "tools_count": 22,
-    "stars_total": 779,
+    "tools_count": 21,
+    "stars_total": 780,
     "featured_count": 4,
     "followers": 98
   },
@@ -11,8 +11,8 @@
       "name": "palm-tree",
       "description": "🌴 An internet traffic noise generater using a ton of random parameters including: using 30+ personas, 10 parallel generators, chaos theory, live headlines, and more. Bash, Python, or both!",
       "topics": [],
-      "stars": 154,
-      "last_updated": "2026-11-25T11:38:40Z",
+      "stars": 155,
+      "last_updated": "2026-12-02T23:38:36Z",
       "language": "Python",
       "homepage": "https://thumpersecure.github.io/palm-tree/",
       "html_url": "https://github.com/thumpersecure/palm-tree",
@@ -246,17 +246,6 @@
       "language": "TypeScript",
       "homepage": "https://thumpersecure.github.io/g2ntfy/",
       "html_url": "https://github.com/thumpersecure/g2ntfy",
-      "featured": false
-    },
-    {
-      "name": "gaslighting-wiki",
-      "description": "Research-based wiki on gaslighting: tactics, contexts, PTSD/complex PTSD, the studies, recovery",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-12-01T22:53:48Z",
-      "language": "HTML",
-      "homepage": null,
-      "html_url": "https://github.com/thumpersecure/gaslighting-wiki",
       "featured": false
     },
     {
