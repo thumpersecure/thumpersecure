@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-04T06:28:09.232Z",
+  "last_updated_utc": "2026-12-05T14:48:19.678Z",
   "stats": {
     "tools_count": 21,
-    "stars_total": 780,
+    "stars_total": 782,
     "featured_count": 4,
     "followers": 99
   },
@@ -91,8 +91,8 @@
         "guide",
         "opt-out"
       ],
-      "stars": 73,
-      "last_updated": "2026-11-29T20:28:16Z",
+      "stars": 75,
+      "last_updated": "2026-12-05T10:41:01Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/opt-out-manual-2026/",
       "html_url": "https://github.com/thumpersecure/opt-out-manual-2026",
