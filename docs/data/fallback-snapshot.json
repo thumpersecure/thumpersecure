@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-05T14:48:19.678Z",
+  "last_updated_utc": "2026-12-06T14:47:18.007Z",
   "stats": {
     "tools_count": 21,
-    "stars_total": 782,
+    "stars_total": 783,
     "featured_count": 4,
     "followers": 99
   },
@@ -144,8 +144,8 @@
         "osint-facebook",
         "osint-tool"
       ],
-      "stars": 20,
-      "last_updated": "2026-11-30T15:41:54Z",
+      "stars": 21,
+      "last_updated": "2026-12-06T01:22:21Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/ofacebook/",
       "html_url": "https://github.com/thumpersecure/ofacebook",
