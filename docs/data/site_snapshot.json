@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-07T17:42:54.842Z",
+  "last_updated_utc": "2026-12-08T17:19:45.520Z",
   "stats": {
-    "tools_count": 21,
-    "stars_total": 784,
+    "tools_count": 24,
+    "stars_total": 795,
     "featured_count": 4,
     "followers": 99
   },
@@ -34,7 +34,7 @@
         "telephone-number"
       ],
       "stars": 147,
-      "last_updated": "2026-12-06T20:51:42Z",
+      "last_updated": "2026-12-08T12:53:34Z",
       "language": "Python",
       "homepage": "https://thumpersecure.github.io/Telespot/",
       "html_url": "https://github.com/thumpersecure/Telespot",
@@ -60,8 +60,8 @@
         "phone-number",
         "telephone-number"
       ],
-      "stars": 88,
-      "last_updated": "2026-11-20T17:28:23Z",
+      "stars": 89,
+      "last_updated": "2026-12-08T08:19:26Z",
       "language": "JavaScript",
       "homepage": null,
       "html_url": "https://github.com/thumpersecure/xTELENUMSINT",
@@ -77,8 +77,8 @@
         "osint-tool",
         "osint-tools"
       ],
-      "stars": 87,
-      "last_updated": "2026-11-14T00:47:39Z",
+      "stars": 88,
+      "last_updated": "2026-12-08T08:17:57Z",
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/thumpersecure/Telespotter",
@@ -110,6 +110,17 @@
       "featured": false
     },
     {
+      "name": "spicy-cat",
+      "description": "💋 An online privacy tool that generates realistic digital personas and human-like behavioral noise to disrupt profiling, correlation, and attribution. For best results use TOR and Firefox. Coded in Python.",
+      "topics": [],
+      "stars": 26,
+      "last_updated": "2026-09-02T00:09:29Z",
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/thumpersecure/spicy-cat",
+      "featured": false
+    },
+    {
       "name": "TelespotXX",
       "description": "👁️‍🗨️ Telespot , TelespotX, and Telespotter ... all in ONE web app for easier use for all OSINT Specialists.",
       "topics": [
@@ -119,22 +130,11 @@
         "osint-tool",
         "phone-numbers"
       ],
-      "stars": 27,
-      "last_updated": "2026-09-30T01:49:56Z",
+      "stars": 26,
+      "last_updated": "2026-12-08T12:53:52Z",
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/thumpersecure/TelespotXX",
-      "featured": false
-    },
-    {
-      "name": "spicy-cat",
-      "description": "💋 An online privacy tool that generates realistic digital personas and human-like behavioral noise to disrupt profiling, correlation, and attribution. For best results use TOR and Firefox. Coded in Python.",
-      "topics": [],
-      "stars": 26,
-      "last_updated": "2026-09-02T00:09:29Z",
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/thumpersecure/spicy-cat",
       "featured": false
     },
     {
@@ -201,6 +201,116 @@
       "featured": false
     },
     {
+      "name": "anti-corruption-wiki",
+      "description": "Corruption & Integrity Wiki: a retro MediaWiki-style static reference on anti-corruption frameworks, investigation, detection, technology, and measurement",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:40Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/anti-corruption-wiki/",
+      "html_url": "https://github.com/thumpersecure/anti-corruption-wiki",
+      "featured": false
+    },
+    {
+      "name": "fraud-osint",
+      "description": "📝 Retro MediaWiki-style static wiki on forensic accounting & OSINT — built from a 7-source review + verified 2024-2026 research.",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:30Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/fraud-osint/",
+      "html_url": "https://github.com/thumpersecure/fraud-osint",
+      "featured": false
+    },
+    {
+      "name": "french-101",
+      "description": "🇫🇷french-101 is a browser-based French I course shaped like a Paris métro line. Each chapter is a station. You practice daily with audio from your device’s French voice, then speak back into the mic for an instant score.",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T02:11:26Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/french-101/",
+      "html_url": "https://github.com/thumpersecure/french-101",
+      "featured": false
+    },
+    {
+      "name": "gaslighting-wiki",
+      "description": "Research-based wiki on gaslighting: tactics, contexts, PTSD/complex PTSD, the studies, recovery",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:21Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/gaslighting-wiki/",
+      "html_url": "https://github.com/thumpersecure/gaslighting-wiki",
+      "featured": false
+    },
+    {
+      "name": "greystar-review",
+      "description": "The Greystar Review — sourced record of lawsuits, regulators, reporting and tenant letters on Greystar and Bob Faith",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:17Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/greystar-review/",
+      "html_url": "https://github.com/thumpersecure/greystar-review",
+      "featured": false
+    },
+    {
+      "name": "lens-veil",
+      "description": "👓 lens-veil - Privacy screen generator: hide an image or text behind a colour filter. (Best with different colored lens glasses or color filter on mobile). ",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:26Z",
+      "language": "JavaScript",
+      "homepage": "https://thumpersecure.github.io/lens-veil/",
+      "html_url": "https://github.com/thumpersecure/lens-veil",
+      "featured": false
+    },
+    {
+      "name": "loveabuse-wiki",
+      "description": "Static Monobook-style wiki archive of the amazing info provided by this website. https://abuseandrelationships.org",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:39Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/loveabuse-wiki/",
+      "html_url": "https://github.com/thumpersecure/loveabuse-wiki",
+      "featured": false
+    },
+    {
+      "name": "philly-civic-wiki",
+      "description": "Philadelphia Civic Wiki: how Philadelphia politics, city departments, unions and institutions work",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:36Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/philly-civic-wiki/",
+      "html_url": "https://github.com/thumpersecure/philly-civic-wiki",
+      "featured": false
+    },
+    {
+      "name": "phl-rental-license-log",
+      "description": "📊 Daily append-only change log of Philadelphia Active/Expired rental licenses (public open data from phl.carto.com). Proof-of-concept history tracker.",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:34Z",
+      "language": "HTML",
+      "homepage": "https://thumpersecure.github.io/phl-rental-license-log/",
+      "html_url": "https://github.com/thumpersecure/phl-rental-license-log",
+      "featured": false
+    },
+    {
+      "name": "scanline-glitch",
+      "description": "🪩📀 working glitch engine for 3d",
+      "topics": [],
+      "stars": 1,
+      "last_updated": "2026-12-08T01:59:32Z",
+      "language": "JavaScript",
+      "homepage": "https://thumpersecure.github.io/scanline-glitch/",
+      "html_url": "https://github.com/thumpersecure/scanline-glitch",
+      "featured": false
+    },
+    {
       "name": "zweather",
       "description": "⚡️Zweather is the honest weather forecast app that shows you the weather forecast and what prior forecasts have changed. ",
       "topics": [
@@ -213,83 +323,6 @@
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/zweather/",
       "html_url": "https://github.com/thumpersecure/zweather",
-      "featured": false
-    },
-    {
-      "name": "anti-corruption-wiki",
-      "description": "Corruption & Integrity Wiki: a retro MediaWiki-style static reference on anti-corruption frameworks, investigation, detection, technology, and measurement",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-01T05:56:47Z",
-      "language": "HTML",
-      "homepage": "https://thumpersecure.github.io/anti-corruption-wiki/",
-      "html_url": "https://github.com/thumpersecure/anti-corruption-wiki",
-      "featured": false
-    },
-    {
-      "name": "fraud-osint",
-      "description": "📝 Retro MediaWiki-style static wiki on forensic accounting & OSINT — built from a 7-source review + verified 2024-2026 research.",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-01T05:57:12Z",
-      "language": "HTML",
-      "homepage": "https://thumpersecure.github.io/fraud-osint/",
-      "html_url": "https://github.com/thumpersecure/fraud-osint",
-      "featured": false
-    },
-    {
-      "name": "g2ntfy",
-      "description": "ntfy notifications on Even Realities G2 glasses: Even Hub plugin + iPhone PWA",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-12-01T03:46:58Z",
-      "language": "TypeScript",
-      "homepage": "https://thumpersecure.github.io/g2ntfy/",
-      "html_url": "https://github.com/thumpersecure/g2ntfy",
-      "featured": false
-    },
-    {
-      "name": "greystar-review",
-      "description": "The Greystar Review — sourced record of lawsuits, regulators, reporting and tenant letters on Greystar and Bob Faith",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-03T11:17:25Z",
-      "language": "HTML",
-      "homepage": "https://thumpersecure.github.io/greystar-review/",
-      "html_url": "https://github.com/thumpersecure/greystar-review",
-      "featured": false
-    },
-    {
-      "name": "philly-civic-wiki",
-      "description": "Philadelphia Civic Wiki: how Philadelphia politics, city departments, unions and institutions work",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-01T06:02:11Z",
-      "language": "HTML",
-      "homepage": "https://thumpersecure.github.io/philly-civic-wiki/",
-      "html_url": "https://github.com/thumpersecure/philly-civic-wiki",
-      "featured": false
-    },
-    {
-      "name": "phl-rental-license-log",
-      "description": "📊 Daily append-only change log of Philadelphia Active/Expired rental licenses (public open data from phl.carto.com). Proof-of-concept history tracker.",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-11T17:08:56Z",
-      "language": "HTML",
-      "homepage": "https://thumpersecure.github.io/phl-rental-license-log/",
-      "html_url": "https://github.com/thumpersecure/phl-rental-license-log",
-      "featured": false
-    },
-    {
-      "name": "scanline-glitch",
-      "description": "🪩📀 working glitch engine for 3d",
-      "topics": [],
-      "stars": 0,
-      "last_updated": "2026-11-01T06:00:24Z",
-      "language": "JavaScript",
-      "homepage": "https://thumpersecure.github.io/scanline-glitch/",
-      "html_url": "https://github.com/thumpersecure/scanline-glitch",
       "featured": false
     }
   ]
