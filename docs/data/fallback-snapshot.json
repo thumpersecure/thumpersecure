@@ -1,10 +1,10 @@
 {
-  "last_updated_utc": "2026-12-08T17:19:45.520Z",
+  "last_updated_utc": "2026-12-09T19:31:33.682Z",
   "stats": {
     "tools_count": 24,
-    "stars_total": 795,
+    "stars_total": 798,
     "featured_count": 4,
-    "followers": 99
+    "followers": 100
   },
   "repos": [
     {
@@ -33,8 +33,8 @@
         "phone-number",
         "telephone-number"
       ],
-      "stars": 147,
-      "last_updated": "2026-12-08T12:53:34Z",
+      "stars": 148,
+      "last_updated": "2026-12-08T19:09:59Z",
       "language": "Python",
       "homepage": "https://thumpersecure.github.io/Telespot/",
       "html_url": "https://github.com/thumpersecure/Telespot",
@@ -44,8 +44,8 @@
       "name": "Spin",
       "description": "🕸️  SpinWeb Browser - A full featured desktop application for OSINT, security, and extreme privacy. Next Generation Features and Advanced OSINT Tools. New Jessica Jones Version!",
       "topics": [],
-      "stars": 99,
-      "last_updated": "2026-11-20T03:41:47Z",
+      "stars": 100,
+      "last_updated": "2026-12-09T13:19:06Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/Spin/",
       "html_url": "https://github.com/thumpersecure/Spin",
@@ -144,8 +144,8 @@
         "osint-facebook",
         "osint-tool"
       ],
-      "stars": 21,
-      "last_updated": "2026-12-06T01:22:21Z",
+      "stars": 22,
+      "last_updated": "2026-12-09T03:57:28Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/ofacebook/",
       "html_url": "https://github.com/thumpersecure/ofacebook",
