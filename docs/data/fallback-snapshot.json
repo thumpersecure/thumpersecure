@@ -1,7 +1,7 @@
 {
-  "last_updated_utc": "2026-12-14T23:42:43.243Z",
+  "last_updated_utc": "2026-12-16T01:40:04.398Z",
   "stats": {
-    "tools_count": 25,
+    "tools_count": 26,
     "stars_total": 799,
     "featured_count": 4,
     "followers": 100
@@ -224,7 +224,7 @@
     },
     {
       "name": "french-101",
-      "description": "���🇷french-101 is a browser-based French I course shaped like a Paris métro line. Each chapter is a station. You practice daily with audio from your device’s French voice, then speak back into the mic for an instant score.",
+      "description": "🇫🇷french-101 is a browser-based French I course shaped like a Paris métro line. Each chapter is a station. You practice daily with audio from your device’s French voice, then speak back into the mic for an instant score.",
       "topics": [],
       "stars": 1,
       "last_updated": "2026-12-08T02:11:26Z",
@@ -323,6 +323,17 @@
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/zweather/",
       "html_url": "https://github.com/thumpersecure/zweather",
+      "featured": false
+    },
+    {
+      "name": "de-gasified",
+      "description": "Experimental three-minute guided session and short film for people who were gaslit, built from memory and replication research (Loftus & Palmer, Doyen, Freedman & Fraser, Witkowski). A practice exercise, not therapy.",
+      "topics": [],
+      "stars": 0,
+      "last_updated": "2026-12-15T00:40:38Z",
+      "language": "JavaScript",
+      "homepage": "https://thumpersecure.github.io/de-gasified/",
+      "html_url": "https://github.com/thumpersecure/de-gasified",
       "featured": false
     },
     {
