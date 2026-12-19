@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-17T11:59:12.360Z",
+  "last_updated_utc": "2026-12-19T11:08:30.436Z",
   "stats": {
     "tools_count": 26,
-    "stars_total": 799,
+    "stars_total": 801,
     "featured_count": 4,
     "followers": 100
   },
@@ -44,8 +44,8 @@
       "name": "Spin",
       "description": "🕸️  SpinWeb Browser - A full featured desktop application for OSINT, security, and extreme privacy. Next Generation Features and Advanced OSINT Tools. New Jessica Jones Version!",
       "topics": [],
-      "stars": 100,
-      "last_updated": "2026-12-09T13:19:06Z",
+      "stars": 101,
+      "last_updated": "2026-12-18T05:54:51Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/Spin/",
       "html_url": "https://github.com/thumpersecure/Spin",
@@ -171,8 +171,8 @@
         "webapp",
         "wireless"
       ],
-      "stars": 15,
-      "last_updated": "2026-12-01T21:20:10Z",
+      "stars": 16,
+      "last_updated": "2026-12-18T16:41:08Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/blueTTool/",
       "html_url": "https://github.com/thumpersecure/blueTTool",
