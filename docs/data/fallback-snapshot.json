@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-27T12:14:29.881Z",
+  "last_updated_utc": "2026-12-28T14:57:55.101Z",
   "stats": {
     "tools_count": 26,
-    "stars_total": 802,
+    "stars_total": 801,
     "featured_count": 4,
     "followers": 100
   },
@@ -33,8 +33,8 @@
         "phone-number",
         "telephone-number"
       ],
-      "stars": 149,
-      "last_updated": "2026-12-19T14:20:08Z",
+      "stars": 148,
+      "last_updated": "2026-12-28T14:14:56Z",
       "language": "Python",
       "homepage": "https://thumpersecure.github.io/Telespot/",
       "html_url": "https://github.com/thumpersecure/Telespot",
