@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-29T14:05:43.823Z",
+  "last_updated_utc": "2026-12-30T13:16:41.536Z",
   "stats": {
     "tools_count": 26,
-    "stars_total": 801,
+    "stars_total": 802,
     "featured_count": 4,
     "followers": 100
   },
@@ -91,8 +91,8 @@
         "guide",
         "opt-out"
       ],
-      "stars": 75,
-      "last_updated": "2026-12-05T10:41:01Z",
+      "stars": 76,
+      "last_updated": "2026-12-30T09:22:11Z",
       "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/opt-out-manual-2026/",
       "html_url": "https://github.com/thumpersecure/opt-out-manual-2026",
@@ -183,8 +183,8 @@
       "description": "❤️‍🔥LOVEBOMB",
       "topics": [],
       "stars": 2,
-      "last_updated": "2026-11-01T05:57:31Z",
-      "language": "HTML",
+      "last_updated": "2026-12-29T16:24:26Z",
+      "language": "JavaScript",
       "homepage": "https://thumpersecure.github.io/LOVE-BOMB/",
       "html_url": "https://github.com/thumpersecure/LOVE-BOMB",
       "featured": false
